@@ -26,11 +26,12 @@ body {
     flex-direction: column;
     box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
 }
+
 /*bloco central do login*/
 
 .login {
     font-size: 45px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: #4fdab7;
     opacity: 50%;
 }
@@ -45,8 +46,8 @@ body {
 
 .ema {
     font-size: 20px;
-    opacity: 50%; 
-    font-family: Arial, Helvetica, sans-serif;
+    opacity: 50%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     width: 100%;
     margin-bottom: 10px;
 }
@@ -58,8 +59,8 @@ body {
 
 .sen {
     font-size: 20px;
-    opacity: 50%; 
-    font-family: Arial, Helvetica, sans-serif;
+    opacity: 50%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     width: 100%;
     margin-bottom: 10px;
 }
@@ -92,10 +93,11 @@ input {
     border-radius: 12px;
     text-decoration: none;
     color: #4fdab7;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 .botao:hover {
     transition: 200ms;
     transform: scale(1.1);
-    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 0 30px #4fdab7;
 }
